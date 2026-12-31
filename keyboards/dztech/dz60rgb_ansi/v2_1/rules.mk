@@ -1,1 +1,1 @@
-BOOTLOADER_SIZE = 6144
+BOOTLOADER = atmel-dfu
